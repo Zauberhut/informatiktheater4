@@ -364,7 +364,7 @@ namespace informatiktheater {
          */
         //% blockId=informatiktheater_matrixShowText
         //% block="%matrix text: %text|shift: %xOffset|color: %color"
-        //% block.loc.de="%matrix Text: %text|verschieben: %xOffset|Farbe: %color"
+        //% block.loc.de="%matrix Text: %text|an der Stelle: %xOffset|Farbe: %color"
         //% color.shadow=informatiktheater_namedColor
         //% xOffset.defl=0 xOffset.min=0 xOffset.max=32
         //% subcategory="Matrix" group="Features"
